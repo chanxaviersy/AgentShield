@@ -9,7 +9,7 @@ description = "Prompt-injection defence for tool-using LLM agents"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Xavier Chan" }]
+authors = [{ name = "Xiangyu Chen (Xavier)", email = "chanxaviersy@gmail.com" }]
 keywords = [
     "prompt-injection",
     "llm-security",
